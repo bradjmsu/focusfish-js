@@ -1,0 +1,39 @@
+{
+  "name": "@focusfish/sdk",
+  "version": "0.1.0",
+  "description": "Official JavaScript/TypeScript client for the FocusFish REST API: classify, score, and research companies and people with cited sources.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "focusfish",
+    "enrichment",
+    "prospect-research",
+    "lead-scoring",
+    "b2b",
+    "api"
+  ],
+  "homepage": "https://focusfish.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bradjmsu/focusfish-js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
